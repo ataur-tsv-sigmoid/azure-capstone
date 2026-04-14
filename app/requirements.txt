@@ -1,0 +1,23 @@
+# Azure Storage (ADLS)
+azure-storage-blob
+
+# Azure Document Intelligence (used via LangChain loader)
+langchain
+langchain-community
+
+# Core utilities
+python-dotenv
+pypdf
+# Optional but recommended (used internally by loaders)
+pydantic
+requests
+
+azure-ai-formrecognizer
+azure-ai-documentintelligence
+azure-identity
+
+fastapi
+uvicorn
+python-multipart
+
+psycopg2-binary
