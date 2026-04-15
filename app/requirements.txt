@@ -25,6 +25,7 @@ python-multipart
 
 # DB Service
 psycopg2-binary
+celery
 
 # openai
 # azure-search-documents
