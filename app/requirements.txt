@@ -1,23 +1,30 @@
 # Azure Storage (ADLS)
 azure-storage-blob
 
-# Azure Document Intelligence (used via LangChain loader)
+# RAG
 langchain
 langchain-community
+sentence-transformers
 
 # Core utilities
 python-dotenv
 pypdf
-# Optional but recommended (used internally by loaders)
+
 pydantic
 requests
 
+# Azure Services
 azure-ai-formrecognizer
 azure-ai-documentintelligence
 azure-identity
 
+# Backend Services
 fastapi
 uvicorn
 python-multipart
 
+# DB Service
 psycopg2-binary
+
+# openai
+# azure-search-documents
